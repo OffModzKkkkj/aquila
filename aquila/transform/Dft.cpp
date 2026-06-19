@@ -71,7 +71,7 @@ namespace Aquila
             {
                 sum += spectrum[n] * std::pow(WN, -static_cast<int>(n * k));
             }
-            x[k] = std::abs(sum) / static_cast<double>(N);
+            x[k] = sum.real() / static_cast<double>(N);
         }
     }
 }
